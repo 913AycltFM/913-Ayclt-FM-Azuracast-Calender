@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-11-1796342400-1796356800@913aycltfm
-DTSTAMP:20261127T025828Z
-DTSTART:20261204T000000Z
-DTEND:20261204T040000Z
-SUMMARY:[91.3 Ayclt FM] DJ Nicko
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /7/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/7/art
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-1-8-1796392800-1796400000@913aycltfm
 DTSTAMP:20261127T210530Z
 DTSTART:20261204T140000Z
