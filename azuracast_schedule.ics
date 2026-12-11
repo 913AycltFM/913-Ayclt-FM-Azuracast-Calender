@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-11-1796947200-1796961600@913aycltfm
-DTSTAMP:20261204T031814Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:[91.3 Ayclt FM] DJ Nicko
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /7/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/7/art
-END:VEVENT
-BEGIN:VEVENT
-UID:ayclt-2-2-1796954400-1796958000@913aycltfm
-DTSTAMP:20261204T031814Z
-DTSTART:20261211T020000Z
-DTEND:20261211T030000Z
-SUMMARY:[91.3 Ayclt FM HD2] Deep Cuts With Steve Habig
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm_hd2
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm_hd2
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/static/uploads/91.3_ay
- clt_fm_hd2/background.1794491282.jpg"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
- 1.3_ayclt_fm_hd2/background.1794491282.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-1-8-1796997600-1797004800@913aycltfm
 DTSTAMP:20261204T214143Z
 DTSTART:20261211T140000Z
@@ -328,5 +302,31 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
  /7/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
  reamer/7/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-2-2-1797559200-1797562800@913aycltfm
+DTSTAMP:20261211T155253Z
+DTSTART:20261218T020000Z
+DTEND:20261218T030000Z
+SUMMARY:[91.3 Ayclt FM HD2] Deep Cuts With Steve Habig
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm_hd2
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm_hd2
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/static/uploads/91.3_ay
+ clt_fm_hd2/background.1794491282.jpg"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
+ 1.3_ayclt_fm_hd2/background.1794491282.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-8-1797602400-1797609600@913aycltfm
+DTSTAMP:20261211T155253Z
+DTSTART:20261218T140000Z
+DTEND:20261218T160000Z
+SUMMARY:[91.3 Ayclt FM] JB In The Morning
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /4/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/4/art
 END:VEVENT
 END:VCALENDAR
