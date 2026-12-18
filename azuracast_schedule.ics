@@ -31,6 +31,19 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
 END:VEVENT
 BEGIN:VEVENT
+UID:ayclt-1-21-1797595200-1797602400@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261218T120000Z
+DTEND:20261218T140000Z
+SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /20/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/20/art
+END:VEVENT
+BEGIN:VEVENT
 UID:ayclt-1-8-1797602400-1797609600@913aycltfm
 DTSTAMP:20261211T155253Z
 DTSTART:20261218T140000Z
@@ -161,6 +174,19 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
 END:VEVENT
 BEGIN:VEVENT
+UID:ayclt-1-21-1797854400-1797861600@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261221T120000Z
+DTEND:20261221T140000Z
+SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /20/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/20/art
+END:VEVENT
+BEGIN:VEVENT
 UID:ayclt-1-8-1797861600-1797868800@913aycltfm
 DTSTAMP:20261214T212651Z
 DTSTART:20261221T140000Z
@@ -213,17 +239,17 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:ayclt-1-13-1797944400-1797951600@913aycltfm
-DTSTAMP:20261215T153753Z
-DTSTART:20261222T130000Z
-DTEND:20261222T150000Z
-SUMMARY:[91.3 Ayclt FM] Best Of JB In the Morning (Tuesday Edition)
+UID:ayclt-1-21-1797940800-1797948000@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261222T120000Z
+DTEND:20261222T140000Z
+SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /4/art"\n+++
+ /20/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/4/art
+ reamer/20/art
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-4-1797951600-1797958800@913aycltfm
@@ -250,6 +276,19 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/static/uploads/91.3_ay
  clt_fm_hd2/background.1794491282.jpg"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-21-1798027200-1798034400@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261223T120000Z
+DTEND:20261223T140000Z
+SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /20/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/20/art
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-8-1798034400-1798041600@913aycltfm
@@ -304,17 +343,17 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:ayclt-1-14-1798117200-1798124400@913aycltfm
-DTSTAMP:20261217T133757Z
-DTSTART:20261224T130000Z
-DTEND:20261224T150000Z
-SUMMARY:[91.3 Ayclt FM] Best Of JB In the Morning (Thursday Edition)
+UID:ayclt-1-21-1798113600-1798120800@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261224T120000Z
+DTEND:20261224T140000Z
+SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /4/art"\n+++
+ /20/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/4/art
+ reamer/20/art
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-5-1798124400-1798138800@913aycltfm
@@ -328,5 +367,18 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
  /3/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
  reamer/3/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-11-1798156800-1798171200@913aycltfm
+DTSTAMP:20261218T014311Z
+DTSTART:20261225T000000Z
+DTEND:20261225T040000Z
+SUMMARY:[91.3 Ayclt FM] DJ Nicko
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /7/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/7/art
 END:VEVENT
 END:VCALENDAR
