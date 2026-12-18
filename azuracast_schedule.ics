@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-8-1797602400-1797609600@913aycltfm
-DTSTAMP:20261211T155253Z
-DTSTART:20261218T140000Z
-DTEND:20261218T160000Z
-SUMMARY:[91.3 Ayclt FM] JB In The Morning
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /4/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/4/art
-END:VEVENT
-BEGIN:VEVENT
-UID:ayclt-1-9-1797609600-1797616800@913aycltfm
-DTSTAMP:20261212T080157Z
-DTSTART:20261218T160000Z
-DTEND:20261218T180000Z
-SUMMARY:[91.3 Ayclt FM] DJ WolfDen
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /6/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/6/art
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-1-6-1797620400-1797627600@913aycltfm
 DTSTAMP:20261212T080157Z
 DTSTART:20261218T190000Z
@@ -380,5 +354,18 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
  /4/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
  reamer/4/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-9-1798214400-1798221600@913aycltfm
+DTSTAMP:20261218T185225Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:[91.3 Ayclt FM] DJ WolfDen
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /6/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/6/art
 END:VEVENT
 END:VCALENDAR
