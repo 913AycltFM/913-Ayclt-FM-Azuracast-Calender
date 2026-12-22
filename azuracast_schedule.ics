@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-21-1797940800-1797948000@913aycltfm
-DTSTAMP:20261218T014311Z
-DTSTART:20261222T120000Z
-DTEND:20261222T140000Z
-SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /20/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/20/art
-END:VEVENT
-BEGIN:VEVENT
-UID:ayclt-1-4-1797951600-1797958800@913aycltfm
-DTSTAMP:20261215T153753Z
-DTSTART:20261222T150000Z
-DTEND:20261222T170000Z
-SUMMARY:[91.3 Ayclt FM] Rock Doc
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /3/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/3/art
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-2-2-1797991200-1797994800@913aycltfm
 DTSTAMP:20261216T072851Z
 DTSTART:20261223T020000Z
@@ -45,10 +19,10 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-21-1798027200-1798034400@913aycltfm
-DTSTAMP:20261218T014311Z
+DTSTAMP:20261222T181922Z
 DTSTART:20261223T120000Z
 DTEND:20261223T140000Z
-SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
@@ -110,10 +84,10 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-21-1798113600-1798120800@913aycltfm
-DTSTAMP:20261218T014311Z
+DTSTAMP:20261222T181922Z
 DTSTART:20261224T120000Z
 DTEND:20261224T140000Z
-SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
@@ -162,10 +136,10 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-21-1798200000-1798207200@913aycltfm
-DTSTAMP:20261218T140741Z
+DTSTAMP:20261222T181922Z
 DTSTART:20261225T120000Z
 DTEND:20261225T140000Z
-SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
@@ -292,10 +266,10 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
 END:VEVENT
 BEGIN:VEVENT
 UID:ayclt-1-21-1798459200-1798466400@913aycltfm
-DTSTAMP:20261221T170859Z
+DTSTAMP:20261222T181922Z
 DTSTART:20261228T120000Z
 DTEND:20261228T140000Z
-SUMMARY:[91.3 Ayclt FM] DJ Tino Burke
+SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
 URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
 DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
@@ -354,5 +328,31 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/static/uploads/91.3_ay
  clt_fm_hd2/background.1794491282.jpg"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/static/uploads/9
  1.3_ayclt_fm_hd2/background.1794491282.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-21-1798545600-1798552800@913aycltfm
+DTSTAMP:20261222T181922Z
+DTSTART:20261229T120000Z
+DTEND:20261229T140000Z
+SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /20/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/20/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-4-1798556400-1798563600@913aycltfm
+DTSTAMP:20261222T181922Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:[91.3 Ayclt FM] Rock Doc
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /3/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/3/art
 END:VEVENT
 END:VCALENDAR
