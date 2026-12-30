@@ -5,19 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-10-1798653600-1798660800@913aycltfm
-DTSTAMP:20261224T164905Z
-DTSTART:20261230T180000Z
-DTEND:20261230T200000Z
-SUMMARY:[91.3 Ayclt FM] DJ WolfDen
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /6/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/6/art
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-1-16-1798675200-1798686000@913aycltfm
 DTSTAMP:20261224T164905Z
 DTSTART:20261231T000000Z
@@ -354,5 +341,18 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
  /4/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
  reamer/4/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-10-1799258400-1799265600@913aycltfm
+DTSTAMP:20261230T222927Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:[91.3 Ayclt FM] DJ WolfDen
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /6/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/6/art
 END:VEVENT
 END:VCALENDAR
