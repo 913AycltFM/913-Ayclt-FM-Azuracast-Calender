@@ -5,45 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:91.3 Ayclt FM
 BEGIN:VEVENT
-UID:ayclt-1-21-1798804800-1798812000@913aycltfm
-DTSTAMP:20261225T160025Z
-DTSTART:20270101T120000Z
-DTEND:20270101T140000Z
-SUMMARY:[91.3 Ayclt FM] The Tino and The Hiz Show
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /20/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/20/art
-END:VEVENT
-BEGIN:VEVENT
-UID:ayclt-1-8-1798812000-1798819200@913aycltfm
-DTSTAMP:20261225T160025Z
-DTSTART:20270101T140000Z
-DTEND:20270101T160000Z
-SUMMARY:[91.3 Ayclt FM] JB In The Morning
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /4/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/4/art
-END:VEVENT
-BEGIN:VEVENT
-UID:ayclt-1-9-1798819200-1798826400@913aycltfm
-DTSTAMP:20261225T160025Z
-DTSTART:20270101T160000Z
-DTEND:20270101T180000Z
-SUMMARY:[91.3 Ayclt FM] DJ WolfDen
-URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
-DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
- /6/art"\n+++
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
- reamer/6/art
-END:VEVENT
-BEGIN:VEVENT
 UID:ayclt-1-6-1798830000-1798837200@913aycltfm
 DTSTAMP:20261225T211605Z
 DTSTART:20270101T190000Z
@@ -367,5 +328,44 @@ DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
  /20/art"\n+++
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
  reamer/20/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-8-1799416800-1799424000@913aycltfm
+DTSTAMP:20270101T203225Z
+DTSTART:20270108T140000Z
+DTEND:20270108T160000Z
+SUMMARY:[91.3 Ayclt FM] JB In The Morning
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /4/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/4/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-9-1799424000-1799431200@913aycltfm
+DTSTAMP:20270101T203225Z
+DTSTART:20270108T160000Z
+DTEND:20270108T180000Z
+SUMMARY:[91.3 Ayclt FM] DJ WolfDen
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /6/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/6/art
+END:VEVENT
+BEGIN:VEVENT
+UID:ayclt-1-6-1799434800-1799442000@913aycltfm
+DTSTAMP:20270101T203225Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:[91.3 Ayclt FM] Rock Doc
+URL:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+LOCATION:https://radio.913aycltfm.com/public/91.3_ayclt_fm
+DESCRIPTION:+++\ncover="https://radio.913aycltfm.com/api/station/1/streamer
+ /3/art"\n+++
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://radio.913aycltfm.com/api/station/1/st
+ reamer/3/art
 END:VEVENT
 END:VCALENDAR
